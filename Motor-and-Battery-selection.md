@@ -195,15 +195,7 @@ I(design) = 2 × 1.5
 
 I(design) = 3 A
 
-### Battery Capacity for 2 Hours
 
-Capacity = Current × Time
-
-Capacity = 3 × 2
-
-Capacity = 6 Ah
-
-Battery Capacity ≈ **6000 mAh**
 
 ---
 
@@ -220,7 +212,6 @@ Battery Capacity ≈ **6000 mAh**
 | Recommended Motor | **BO Motor, 100–150 RPM, ≥ 2 kg·cm Torque** |
 | Total Current | 2 A |
 | Design Current | 3 A |
-| Battery Capacity for 2 Hours | **6000 mAh (6 Ah)** |
 
 ---
 
