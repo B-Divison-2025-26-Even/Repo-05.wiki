@@ -8,7 +8,7 @@
 
 - Length = 265.711 mm = **26.57 cm**
 - Width = 150 mm = **15 cm**
-- Height = **6.5 cm**
+- Height = **6 mm**
 - Material Density (Acrylic) = **1.19 g/cm³**
 
 ### Motors
@@ -40,19 +40,19 @@
 
 V = L × B × H
 
-V = 26.57 × 15 × 6.5
+V = 26.57 × 15 × 0.6
 
-V = 2590.5 cm³
+V = 239.13 cm³
 
 ### Mass of Chassis
 
 m = ρ × V
 
-m = 1.19 × 2590.5
+m = 1.19 × 239.13
 
-m = 3082.7 g
+m = 284.5647 g
 
-m(chassis) = 3.083 kg
+m(chassis) = 569.1294g /0.5691kg
 
 ---
 
@@ -60,11 +60,11 @@ m(chassis) = 3.083 kg
 
 m(total) = m(chassis) + m(motors) + m(battery) + m(ESP32)
 
-= 3082.7 + 175 + 120 + 10
+= 569.1294 + 175 + 120 + 10
 
-= 3387.7 g
+= 874.1294 g
 
-m(total) = 3.39 kg
+m(total) = 0.874 kg
 
 ---
 
@@ -78,11 +78,10 @@ Force required:
 
 F = μ × m × g
 
-F = 0.6 × 3.39 × 9.81
+F = 0.6 × 0.874 × 9.81
 
-F = 19.95 N
+F = 5.144 N
 
-F ≈ 20 N
 
 ---
 
@@ -96,9 +95,9 @@ Torque:
 
 τ = F × r
 
-τ = 20 × 0.03
+τ = 5.144 × 0.03
 
-τ = 0.60 N·m
+τ = 0.15432 N·m
 
 ---
 
@@ -106,23 +105,9 @@ Torque:
 
 1 N·m = 10.197 kg·cm
 
-τ = 0.60 × 10.197
+τ = 0.15432 × 10.197
 
-τ = 6.12 kg·cm
-
-Total wheel torque required:
-
-τ(total) = 6.12 kg·cm
-
----
-
-## 7. Torque Per Motor
-
-For 5 drive motors:
-
-τ(motor) = 6.12 ÷ 5
-
-τ(motor) = 1.22 kg·cm
+τ = 1.5736 kg·cm
 
 ---
 
@@ -134,13 +119,13 @@ SF = 1.5
 
 Required torque per motor:
 
-τ(required) = 1.22 × 1.5
+τ(required) = 1.5736 × 1.5
 
-τ(required) = 1.83 kg·cm
+τ(required) = 2.3604 kg·cm
 
 ### Required Torque Per Motor
 
-**1.8 to 2.0 kg·cm**
+**2 to 2.9 kg·cm**
 
 ---
 
@@ -154,7 +139,7 @@ is sufficient.
 
 ### Recommended Specifications
 
-- Torque: **3–5 kg·cm**
+- Torque: **2-3 kg·cm**
 - Speed: **100–150 RPM**
 
 ### Selected Motor
@@ -203,12 +188,11 @@ I(design) = 3 A
 
 | Parameter | Value |
 |------------|--------|
-| Chassis Mass | 3.083 kg |
-| Total Robot Mass | 3.39 kg |
+| Chassis Mass | 0.5676 kg |
+| Total Robot Mass | 0.8514 kg |
 | Required Tractive Force | 20 N |
-| Total Wheel Torque | 6.12 kg·cm |
-| Torque Per Motor (5 Motors) | 1.22 kg·cm |
-| Torque Per Motor with Safety Factor | **1.83 kg·cm** |
+| Torque Per Motor | 1.5736 kg·cm |
+| Torque Per Motor with Safety Factor | **2.3604 kg·cm** |
 | Recommended Motor | **BO Motor, 100–150 RPM, ≥ 2 kg·cm Torque** |
 | Total Current | 2 A |
 | Design Current | 3 A |
